@@ -1,4 +1,4 @@
-# Project 54: Progressive Delivery Home Lab
+Progressive Delivery Home Lab
 
 ![Level](https://img.shields.io/badge/level-intermediate-yellow)
 ![Cost](https://img.shields.io/badge/cost-local--only-blue)
