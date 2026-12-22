@@ -19,7 +19,7 @@ A hands-on collection of DevOps, Cloud Engineering, Kubernetes, Infrastructure a
 |---|---|---|
 | [Online Boutique Microservices](./online-boutique-microservices) | Kubernetes, Docker, Redis, Kind | Deployment Pending |
 | [OpenAI Chatbot on AWS EKS](./openai-chatbot-eks) | AWS EKS, Terraform, Jenkins, Next.js | Deployment Pending |
-| [Progressive Delivery Home Lab](./project-54-progressive-delivery-home-lab) | Kubernetes, Kind, Argo Rollouts | Initial Deployment Verified |
+| [Progressive Delivery Home Lab](./progressive-delivery-home-lab) | Kubernetes, Kind, Argo Rollouts | Initial Deployment Verified |
 
 ## 📂 Repository Structure
 
@@ -80,7 +80,7 @@ Devops-Project/
 │   ├── project.yaml
 │   └── README.md
 │
-├── project-54-progressive-delivery-home-lab/
+├── progressive-delivery-home-lab/
 │   ├── rollouts/
 │   │   ├── namespace.yaml
 │   │   ├── rollout.yaml
@@ -232,7 +232,7 @@ kubectl create namespace argo-rollouts
 
 kubectl apply --server-side -n argo-rollouts -f https://github.com/argoproj/argo-rollouts/releases/latest/download/install.yaml
 
-cd project-54-progressive-delivery-home-lab
+cd progressive-delivery-home-lab
 
 kubectl apply -f rollouts/
 
@@ -364,3 +364,4 @@ Original source code and third-party components remain subject to their respecti
 ⭐ If you find this repository useful, consider giving it a star.
 
 **Build • Automate • Deploy • Monitor • Improve**
+
